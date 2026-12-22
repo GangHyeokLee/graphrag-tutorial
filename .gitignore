@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment variables
+.env
+
+start_neo.sh
+
+src/graphrag_tutorial/local_embeddings.py
+src/graphrag_tutorial/local_llm.py

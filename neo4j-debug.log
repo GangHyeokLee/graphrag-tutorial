@@ -1,0 +1,43 @@
+11:20:24.130 (main) › Proxy configured: Using system proxy
+11:20:24.169 (main) › Map tile provider requests interceptor configured successfully
+11:20:24.169 (main) › App starting in mode: [32mPRODUCTION[0m
+11:20:24.182 (common) › Using electron net utils []
+11:20:24.196 (common) › Using electron net utils []
+11:20:24.197 (main) › Copying offline resources from /tmp/.mount_neo4j-xE32GD/resources/offline
+11:20:24.201 (main) › Copying /tmp/.mount_neo4j-xE32GD/resources/offline/dbmss to /home/rkdgu/.config/neo4j-desktop/Application/Cache/dbmss
+11:20:24.286 (main) › Copying /tmp/.mount_neo4j-xE32GD/resources/offline/runtime to /home/rkdgu/.config/neo4j-desktop/Application/Cache/runtime
+11:20:24.396 (common) › starting to create watcher with root /home/rkdgu/.config/neo4j-desktop/Application/Data/dbmss []
+11:20:24.510 (main) › [36m● ● ● ● Relate management API is running @ http://127.0.0.1:44222[0m
+11:20:24.510 (main) › [36m● ● ● ● Relate management API (mDNS) @ http://neo4j-desktop-2.local:44222[0m
+11:20:24.511 (main) › [36m● ● ● ● Relate management API (DNS-SD) browse _neo4j-desktop-2._tcp.local[0m
+11:20:24.535 (main) › mDNS: neo4j-desktop-2.local -> 127.0.0.1, ::1; DNS-SD _neo4j-desktop-2._tcp.local -> port 44222
+[43097:1222/112024.620463:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+11:20:24.646 (updater) › Checking for update
+[43097:1222/112024.676896:WARNING:ui/gfx/linux/gbm_support_x11.cc:48] dri3 extension not supported.
+11:20:25.581 (updater) › Update for version 2.4.1 is not available (latest version: 2.4.1, downgrade is disallowed).
+11:20:25.581 (updater) › checkForUpdatesAndNotify called, downloadPromise is null
+11:20:25.755 (aura-api-v2) › Aura API token not found
+11:20:25.962 (aura-api-v2) › Aura API token not found
+11:20:26.468 (aura-api-v2) › Aura API token not found
+11:20:35.692 (common) › Querying database statistics for database "neo4j" []
+11:20:37.687 (common) › Updated database metrics for DBMS "529250d5-6627-44df-adc0-485b6bbd622a" []
+11:20:47.161 (renderer) › 909 performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback.
+[43010:1222/112047.161694:INFO:CONSOLE:909] "performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback.", source: http://localhost:44222/assets/vendor-neo4j-ndl.Dqon72tQ.js (909)
+11:20:47.171 (renderer) › 909 performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback.
+[43010:1222/112047.172097:INFO:CONSOLE:909] "performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback.", source: http://localhost:44222/assets/vendor-neo4j-ndl.Dqon72tQ.js (909)
+11:24:07.727 (aura-api-v2) › Aura API token not found
+11:24:09.600 (aura-api-v2) › Aura API token not found
+11:24:35.176 (aura-api-v2) › Aura API token not found
+12:15:56.728 (aura-api-v2) › Aura API token not found
+12:29:59.265 (aura-api-v2) › Aura API token not found
+13:20:24.646 (updater) › Checking for update
+13:20:25.458 (updater) › Update for version 2.4.1 is not available (latest version: 2.4.1, downgrade is disallowed).
+13:20:25.458 (updater) › checkForUpdatesAndNotify called, downloadPromise is null
+14:42:10.939 (aura-api-v2) › Aura API token not found
+14:47:15.324 (aura-api-v2) › Aura API token not found
+14:47:23.799 (renderer) › 550 Failed to set positions for following nodes: 4:5d2192d5-9a57-4b78-9447-0e0326d58220:0, 4:5d2192d5-9a57-4b78-9447-0e0326d58220:1. They do not exist in the graph.
+[43010:1222/144723.800563:INFO:CONSOLE:550] "Failed to set positions for following nodes: 4:5d2192d5-9a57-4b78-9447-0e0326d58220:0, 4:5d2192d5-9a57-4b78-9447-0e0326d58220:1. They do not exist in the graph.", source: http://localhost:44222/assets/vendor-neo4j-ndl.Dqon72tQ.js (550)
+15:20:24.647 (updater) › Checking for update
+15:20:25.464 (updater) › Update for version 2.4.1 is not available (latest version: 2.4.1, downgrade is disallowed).
+15:20:25.465 (updater) › checkForUpdatesAndNotify called, downloadPromise is null
+16:07:11.881 (aura-api-v2) › Aura API token not found
